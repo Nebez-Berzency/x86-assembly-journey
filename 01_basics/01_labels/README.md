@@ -19,7 +19,7 @@ Here, `start` represents the address of the first instruction
 - Improving code readability in low-level programming.
 
 ### Output
-![Labels Output](docs/images/lables/labels-output.png)
+![Labels Output](docs/images/labels-output.png)
 
 
 ## 📚 Project Journey
